@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LS Vatican Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-auth-compat.js"></script>
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="rgb-border"></div>
+        <div class="login-box">
+            <h1 class="glitch-text">LS Vatican</h1>
+            <p>Akses Sistem Terenkripsi</p>
+            
+            <button id="google-login-btn" class="btn-google">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google">
+                <span>Masuk dengan Google</span>
+            </button>
+
+            <div id="user-info" class="user-card" style="display: none;">
+                <img id="user-photo" src="" alt="Profile">
+                <h3 id="user-name"></h3>
+                <button onclick="logout()">Logout</button>
+            </div>
+
+            <div class="watermark">Powered by LS Vatican</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
